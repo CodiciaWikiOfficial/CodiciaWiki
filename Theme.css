@@ -1,0 +1,30 @@
+[[module CSS]]
+@import url(https://backrooms-wiki.wdfiles.com/local--code/theme%3Abasalt/1);
+@import url(https://backrooms-wiki.wdfiles.com/local--code/theme%3Abasalt/2);
+@import url(https://backrooms-wiki.wdfiles.com/local--code/theme%3Aaea/1);
+[[/module]]
+
+
+[[module CSS]]
+@import url(https://backrooms-wiki.wdfiles.com/local--code/theme%3Abasalt/6)
+[[/module]]
+[[module css]]
+
+
+/* Myrand */
+ 
+
+:root {
+
+   --header-logo: var(--logo);
+    --logo: url(http://codiciafoundation-wiki.wikidot.com/local--files/front:theme/ABF2CF35-6ED6-4B77-9652-A85CBEC21768.png);
+
+    --header-title: var(--title);
+    --header-subtitle: var(--subtitle);
+    --title: "CODICIA WIKI";
+    --subtitle: "ALL HAIL THE AVARICE";
+   
+}
+
+
+[[/module]]
